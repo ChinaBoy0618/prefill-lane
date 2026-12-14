@@ -1,0 +1,26 @@
+prefill-lane
+Copyright 2026 prefill-lane contributors
+
+This product includes software developed as a port of the ReVolta
+prefill-lane architecture. The following files are trimmed or adapted
+from ReVolta's Apache-2.0 licensed sources and carry their original
+SPDX-FileCopyrightText headers:
+
+  - src/config/lane.py            (trimmed: fields unreachable on this fork dropped)
+  - src/v1/lane/partition.py      (SM80 adaptation)
+  - src/v1/lane/prefill.py        (SM80 adaptation)
+  - src/v1/lane/scope.py          (SM80 adaptation)
+  - src/v1/lane/__init__.py       (SM80 adaptation)
+  - src/v1/core/sched/lane.py     (scheduler side, connector-mode rewrite)
+  - patches/config_lane_patch_data.py
+  - patches/forward_context_patch_data.py
+  - patches/gpu_worker_patch_data.py
+
+The remaining files are original work developed for the CMP 170HX
+(sm_80) port, built on:
+
+  - vLLM (Apache-2.0), vllm-project/vllm @ 9c1d45c21
+  - canoziia/vllm-sm80 (Apache-2.0) @ 14049d33
+  - upstream vLLM PR #71544 async-KV-load semantics
+
+Everything in this repository is licensed Apache-2.0 (see LICENSE).
